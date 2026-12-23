@@ -1,0 +1,24 @@
+POST http://localhost:3000/clubs
+Content-Type: application/json
+
+{
+  "name": "caCarita",
+  "image": "escudo invalido de down"
+}
+###
+GET http://localhost:3000/clubs/6b2b5229c03da88688d7f4c5
+
+###
+GET http://localhost:3000/clubs
+
+###
+DELETE http://localhost:3000/clubs/6b2b570104198f169606ff70
+
+###
+PUT http://localhost:3000/clubs/6b2b5229c03da88688d7f4c5
+Content-Type: application/json
+
+{
+    "name": "Atlanta",
+    "image": "Hermoso escudo"
+}
